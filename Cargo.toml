@@ -1,0 +1,19 @@
+[package]
+name = "wgpu_mandelbrot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pollster = "0.3"
+bytemuck = { version = "1.21.0", features = ["derive"] }
+wgpu = "29"
+winit = "0.30"
+
+[[bin]]
+name = "mandel32"
+path = "src/mandel_f32.rs"
+
+
+[[bin]]
+name = "mandel64"
+path = "src/mandel_f64.rs"
